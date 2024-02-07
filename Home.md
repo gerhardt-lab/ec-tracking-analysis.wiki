@@ -1,4 +1,4 @@
-Endothelial cell tracking - documentation
+# Endothelial cell tracking - documentation
 
 
 To run the analysis pipeline just type

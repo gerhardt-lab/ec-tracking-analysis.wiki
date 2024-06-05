@@ -14,8 +14,25 @@ The requirements.txt is in the root of the repository.
 
 ## Data preparation
 
+- key file
+- parameters file
 
+## Run analysis
 
 To run the analysis pipeline just type
 
 python run.py parameters.yml
+
+### 1. Step: Preparation of the TrackMate data
+
+- time correction
+- add condition information and grouping
+
+### 2. Step: Quality control
+
+- track length -> plots
+
+### 3. Step: Plot trajectories
+
+
+

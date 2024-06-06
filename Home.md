@@ -12,7 +12,7 @@ The requirements.txt is in the root of the repository.
 
 ## Data preparation
 
-The tracking data is generated using the ImageJ Plugin TrackMate. The csv with the tracking information is exported for each video. In order to combine several videos for different conditions for further data analysis using this pipeline a parameter file and key file need to be generated, see 
+The tracking data is generated using the ImageJ Plugin TrackMate. The csv with the tracking information is exported for each video. In order to combine several videos for different conditions for further data analysis using this pipeline a parameter file and key file need to be generated, see https://github.com/gerhardt-lab/ec-tracking-analysis/wiki/Data-preparation. 
 
 ## Run analysis
 
